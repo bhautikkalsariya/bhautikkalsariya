@@ -3,7 +3,7 @@
 
 ✉️ **bhautikkalsariya29@gmail.com**
 
-- 🌱 **Currently learning:** C++, Data Structures & Algorithms (DSA),Python
+- 🌱 **Currently learning:** C++,Python,Data Structures & Algorithms (DSA)
 - 📫 **Reach me:** bhautikkalsariya29@gmail.com
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bhautik_2908) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhautikkalsariya29@gmail.com)
